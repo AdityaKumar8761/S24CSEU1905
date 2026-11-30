@@ -1,1 +1,7 @@
 myenv
+
+# Python virtual environment
+/myenve/
+
+# Large datasets
+/labs/ai/ml(lab8)/cifar-10-python.tar.gz
